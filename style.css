@@ -1,0 +1,330 @@
+/* =========================================
+RESET GENERAL
+========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================================
+BODY
+========================================= */
+body {
+    overflow: hidden;
+    font-family: Georgia, serif;
+    background: #000;
+    color: white;
+}
+
+
+/* =========================================
+PORTADA
+========================================= */
+.portada {
+    position: fixed;
+    inset: 0;
+    background-image: url("img/portada.jpg");
+    background-size: cover;
+    background-position: center;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+/* Estados portada */
+.portada-activa .portada {
+    display: flex;
+}
+
+.historia-activa .portada {
+    display: none;
+}
+
+
+/* =========================================
+OVERLAY PORTADA
+========================================= */
+.overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* =========================================
+   BOTÓN PRINCIPAL
+========================================= */
+
+.btn-inicio-grande {
+
+    position: fixed;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    padding: 10px 50px;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    color: white;
+
+    background: linear-gradient(45deg, #ffcc00, #ff6600);
+
+    border: none;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 20px rgba(255, 200, 0, 0.8),
+        0 0 40px rgba(255, 120, 0, 0.6);
+
+    animation: pulse 1.5s infinite;
+
+    transition: all 0.3s ease;
+}
+
+.btn-inicio-grande:hover {
+
+    transform: translateX(-50%) scale(1.12);
+}
+
+
+/* =========================================
+CONTENEDOR HISTORIA
+========================================= */
+.pages-wrapper {
+    width: 100vw;
+    height: 100vh;
+    display: none;
+}
+
+.historia-activa .pages-wrapper {
+    display: block;
+}
+
+
+/* =========================================
+PÁGINAS
+========================================= */
+.pagina {
+    width: 100%;
+    height: 100vh;
+    display: none;
+    padding: 30px;
+}
+
+.pagina.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =========================================
+CONTENEDOR COMIC
+========================================= */
+.comic-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 25px;
+}
+
+
+/* =========================================
+PANEL
+========================================= */
+.panel {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    border: 4px solid white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.115);
+}
+
+.panel img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;   /* 🔥 CAMBIO CLAVE */
+    object-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+
+/* =========================================
+DIÁLOGOS
+========================================= */
+.dialogo {
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    background: rgba(0, 0, 0, 0.72);
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.dialogo h2 {
+    font-size: 1.4rem;
+    line-height: 1.4;
+}
+
+
+/* =========================================
+BOTONES NAVEGACIÓN
+========================================= */
+.botones {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: none;
+    gap: 12px; /* 🔥 reducido (antes 20px) */
+    z-index: 90;
+}
+
+.historia-activa .botones {
+    display: flex;
+}
+
+.btn-cine {
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    background: #b97604cd;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-cine:hover {
+    transform: scale(1.05);
+    background: #8fe2239d;
+}
+
+/* =========================================
+   BOTÓN VOLVER CENTRADO
+========================================= */
+
+.volver-container {
+    position: fixed;
+
+    top: 20px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: none;
+
+    z-index: 100;
+}
+
+/* MOSTRAR BOTÓN VOLVER */
+.historia-activa .volver-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =========================================
+   CRÉDITOS
+========================================= */
+
+.creditos-final {
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    background-image: url("img/final.jpg");
+    background-size: cover;
+    background-position: center;
+
+    z-index: 200;
+
+    padding: 20px;
+}
+
+/* MOSTRAR CRÉDITOS */
+.creditos-activos .creditos-final {
+    display: flex;
+}
+
+/* OCULTAR HISTORIA EN CRÉDITOS */
+.creditos-activos .pages-wrapper,
+.creditos-activos .botones,
+.creditos-activos .volver-container {
+    display: none;
+}
+/* =========================================
+OVERLAY CRÉDITOS
+========================================= */
+.overlay-creditos {
+    width: 90%;
+    max-width: 620px;
+    background: rgba(37, 26, 26, 0.578);
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    backdrop-filter: blur(4px);
+}
+
+.overlay-creditos h1 {
+    font-size: 3rem;
+    margin-bottom: 25px;
+    color: #f4c56a;
+}
+
+.texto-creditos {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+
+.lista-creditos {
+    font-size: 1.1rem;
+    line-height: 2;
+    margin-bottom: 35px;    
+}
+
+
+/* =========================================
+RESPONSIVE
+========================================= */
+@media (max-width: 900px) {
+    .comic-container {
+        flex-direction: column;
+    }
+
+    .dialogo h2 {
+        font-size: 1rem;
+    }
+
+    .overlay-creditos h1 {
+        font-size: 2rem;
+    }
+
+    .btn-inicio-grande {
+        font-size: 1.3rem;
+        padding: 18px 35px;
+    }
+}

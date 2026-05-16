@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Voz del Campo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="portada-activa">
+
+    <!-- =========================================
+    AUDIO
+    ========================================= -->
+    <audio id="audioCampo" loop>
+        <source src="audio/campo.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- =========================================
+    PORTADA
+    ========================================= -->
+    <div class="portada">
+        <div class="overlay">
+            <button id="iniciarHistoria" class="btn-inicio-grande">
+                INICIAR HISTORIA
+            </button>
+        </div>
+    </div>
+
+    <!-- =========================================
+    BOTÓN VOLVER
+    ========================================= -->
+    <div class="volver-container">
+        <button id="volverInicio" class="btn-cine">
+            🏠 Volver al inicio
+        </button>
+    </div>
+
+    <!-- =========================================
+    HISTORIA (PÁGINAS)
+    ========================================= -->
+    <div class="pages-wrapper">
+
+        <!-- PÁGINA 1 -->
+        <div class="pagina active">
+            <div class="comic-container">
+
+                <div class="panel">
+                    <img src="img/Escena1.jpg" alt="Escena 1">
+                    <div class="dialogo">
+                        <h2><center>El gobierno propone un nuevo TLC con EE.UU.</center></h2>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <img src="img/Escena2.jpg" alt="Escena 2">
+                    <div class="dialogo">
+                        <h2><center>Organizaciones campesinas se reúnen para debatir.</center></h2>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- PÁGINA 2 -->
+        <div class="pagina">
+            <div class="comic-container">
+
+                <div class="panel">
+                    <img src="img/Escena3.jpg" alt="Escena 3">
+                    <div class="dialogo">
+                        <h2><center>Algunos quieren adaptarse y competir.</center></h2>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <img src="img/Escena4.jpg" alt="Escena 4">
+                    <div class="dialogo">
+                        <h2><center>Otros defienden la cultura campesina.</center></h2>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- PÁGINA 3 -->
+        <div class="pagina">
+            <div class="comic-container">
+
+                <div class="panel">
+                    <img src="img/Escena5.jpg" alt="Escena 5">
+                    <div class="dialogo">
+                        <h2><center>Economía vs identidad campesina.</center></h2>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <img src="img/Escena6.jpg" alt="Escena 6">
+                    <div class="dialogo">
+                        <h2><center>Se exige protección al campesinado.</center></h2>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- =========================================
+    BOTONES NAVEGACIÓN
+    ========================================= -->
+    <div class="botones">
+        <button id="anterior" class="btn-cine">Anterior</button>
+        <button id="siguiente" class="btn-cine">Siguiente</button>
+    </div>
+
+    <!-- =========================================
+    CRÉDITOS FINALES
+    ========================================= -->
+    <div class="creditos-final">
+        <div class="overlay-creditos">
+
+            <h2>LA VOZ DEL CAMPO</h2>
+
+            <p class="texto-creditos">
+                Gracias por recorrer esta historia.
+            </p>
+
+            <div class="lista-creditos">
+                <p><strong>Desarrollado por:</strong></p>
+                <p></p>Laura Lizeth Mancera Vaca</p>
+                <p>Juan Sebastián Martínez Hurtado</p>
+                <p>Jhon Nicolas Guevara Torres</p>
+                <p>Simon Guevara Morales</p>
+                <p>Jenny Teresa Pescador Bañol</p>
+
+                <br>
+
+                <p><strong>0060_GRUPO 3C - CONTEXTO: POLÍTICA, ÉTICA Y CIUDADANÍA</strong></p>
+    
+
+                <p><strong>TLC y cultura campesina</strong></p>
+                
+            </div>
+
+            <button id="reiniciarHistoria" class="btn-inicio-grande">
+                VOLVER A VER
+            </button>
+
+        </div>
+    </div>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
